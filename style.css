@@ -551,8 +551,8 @@ details p { color: var(--muted); }
 .mail:hover { background: var(--on-dark); color: var(--dark); }
 
 .contact-links { display: flex; flex-direction: column; align-items: flex-end; gap: 14px; justify-self: end; }
-.contact-github { font-size: 14px; color: #b9cbc2; text-decoration: underline; text-decoration-color: var(--on-dark); text-underline-offset: 5px; }
-.contact-github:hover { color: var(--on-dark); }
+.contact-secondary { font-size: 14px; color: #b9cbc2; text-decoration: underline; text-decoration-color: var(--on-dark); text-underline-offset: 5px; }
+.contact-secondary:hover { color: var(--on-dark); }
 
 footer { padding: 22px 0; border-top: 1px solid #ffffff14; background: var(--dark); color: #b9cbc2; font-size: 12px; }
 footer .wrap { display: flex; justify-content: space-between; gap: 20px; }
